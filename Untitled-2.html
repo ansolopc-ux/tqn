@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Đăng nhập hoặc Đăng ký</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            padding: 16px 0;
+            background-color: #ffffff;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            color: #1877f2;
+            font-size: 40px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 20px;
+            gap: 30px;
+            flex-grow: 1;
+        }
+        
+        .intro {
+            max-width: 500px;
+            padding-right: 30px;
+        }
+        
+        .intro h2 {
+            font-size: 28px;
+            font-weight: normal;
+            color: #1c1e21;
+            margin-bottom: 15px;
+        }
+        
+        .login-form {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 396px;
+            text-align: center;
+        }
+        
+        .login-form input {
+            width: 100%;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            border: 1px solid #dddfe2;
+            font-size: 17px;
+        }
+        
+        .login-form input:focus {
+            border-color: #1877f2;
+            box-shadow: 0 0 0 2px #e7f3ff;
+            outline: none;
+        }
+        
+        .login-btn {
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 20px;
+            padding: 12px;
+            font-weight: bold;
+            width: 100%;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+        
+        .login-btn:hover {
+            background-color: #166fe5;
+        }
+        
+        .forgot-pass {
+            color: #1877f2;
+            text-decoration: none;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 20px;
+        }
+        
+        .forgot-pass:hover {
+            text-decoration: underline;
+        }
+        
+        .divider {
+            border-bottom: 1px solid #dadde1;
+            margin: 20px 0;
+        }
+        
+        .create-account {
+            background-color: #42b72a;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            padding: 12px 16px;
+            font-weight: bold;
+            cursor: pointer;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .create-account:hover {
+            background-color: #36a420;
+        }
+        
+        .create-page {
+            margin-top: 28px;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .create-page a {
+            color: #1c1e21;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        .create-page a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-top: auto;
+            text-align: center;
+            font-size: 14px;
+            color: #737373;
+        }
+        
+        .warning {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            border-radius: 4px;
+            padding: 12px;
+            margin: 20px auto;
+            max-width: 980px;
+            text-align: center;
+            color: #333;
+        }
+        
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .intro {
+                padding-right: 0;
+                margin-bottom: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    </div>
+    
+    <header>
+        <div class="logo">facebook</div>
+    </header>
+    
+    <div class="container">
+        <div class="intro">
+            <h2>Facebook giúp bạn kết nối và chia sẻ với mọi người trong cuộc sống của bạn.</h2>
+        </div>
+        
+        <div class="login-form">
+            <form id="loginForm">
+                <input type="text" placeholder="Email hoặc số điện thoại" required>
+                <input type="password" placeholder="Mật khẩu" required>
+                <button type="submit" class="login-btn">Đăng nhập</button>
+            </form>
+            
+            <a href="#" class="forgot-pass">Quên mật khẩu?</a>
+            
+            <div class="divider"></div>
+            
+            <button class="create-account">Tạo tài khoản mới</button>
+        </div>
+    </div>
+    
+    <footer>
+        <p></p>
+    </footer>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Sẽ được gửi thông báo sau 24 giờ.');
+        });
+    </script>
+</body>
+</html>
